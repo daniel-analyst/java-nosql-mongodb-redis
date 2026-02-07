@@ -1,0 +1,34 @@
+<ion-content>
+  <ion-row class="ion-row-container">
+    <ion-col>
+      <ion-card>
+        <ion-card-header>
+          <h1>Login</h1>
+        </ion-card-header>
+        <ion-card-content>
+          <form [formGroup]="formGroup">
+            <ion-row class="ion-row-form">
+              <ion-col>
+                <ion-label>E-mail</ion-label>
+                <ion-input placeholder="E-mal" formControlName="{{loginFormControlName.email}}"
+                           [class.input-error]="isSubmit && formGroup.controls[loginFormControlName.email].invalid"></ion-input>
+              </ion-col>
+            </ion-row>
+            <ion-row class="ion-row-form">
+              <ion-col>
+                <ion-label>Password</ion-label>
+                <ion-input placeholder="Password" formControlName="{{loginFormControlName.password}}"
+                [class.input-error]="isSubmit && formGroup.controls[loginFormControlName.password].invalid"></ion-input>
+              </ion-col>
+            </ion-row>
+          </form>
+          <ion-row class="ion-row-form">
+            <ion-col>
+              <ion-button expand="block" (click)="login()">Login</ion-button>
+            </ion-col>
+          </ion-row>
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+  </ion-row>
+</ion-content>
